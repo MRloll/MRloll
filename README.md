@@ -47,7 +47,7 @@ I build high-performance web applications, real-time chat and streaming experien
 ## Currently Working At
 
 <div align="center">
-<a href="https://wakeb.tech/"><img alt="Wakeb Data" src="https://img.shields.io/badge/Wakeb%20Data-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
+<a href="https://wakeb.tech/" target="_blank"><img alt="Wakeb Data" src="https://img.shields.io/badge/Wakeb%20Data-000000?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 
 **Senior Frontend Developer · July 2024 – Present**
 
